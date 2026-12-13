@@ -1,0 +1,27 @@
+# Bazaar Branding
+
+> Bazaar Branding is a Surat, Gujarat agency that builds QR code menus, digital menus, dish posters and content for cafés and restaurants. The aim is to help small food businesses compete on food, by giving them marketing tools they own.
+
+## What we do
+- QR code menus for cafés and restaurants in Surat, with top-earning dishes placed first, dish photos or motion, and real guest reviews beside dishes.
+- A management panel for tables and QR codes: a QR code per table, zones, seat counts, printable QR table sheets, and code refresh.
+- Digital marketing and content creation: dish posters, hook cards, reel creatives, Meta ad creatives, review frames, discount and gift cards, QR resin menus, standees.
+
+## Who we help
+Cafés, restaurants and dessert counters in Surat that want to improve customer experience, increase average order value, sell more of their higher-priced dishes and reduce the time guests spend waiting for a menu.
+
+## Clients and live menus
+- Table Talk (restaurant), Chente (café), Cafe Beats and Natural Ice Creams (content creation), Byting Korner, Seven Kings.
+- Joining soon: Ushta Tea, Refuel Bar.
+- Live menu: https://chente-menu-bazaar-branding.chente.workers.dev/welcome
+- Live menu: https://topboy-menu.vercel.app/
+
+## Contact
+- Website: https://www.bazaarbranding.com/
+- Email: bazaarbranding471201@gmail.com
+- Phone and WhatsApp: +91 99501 10879, +91 96309 03282
+- Instagram: https://www.instagram.com/bazaar.branding
+- Location: Surat, Gujarat, India
+
+## Notes
+We do not promise fixed sales results. Results vary by café, menu and location.
