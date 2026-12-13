@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bazaar Branding</title>
-<meta name="claude:search" content="Portfolio page for Bazaar Branding, a Surat agency that makes animated QR menus for cafés and restaurants. Bold orange and black poster-style layout with huge condensed type, a menu-board list of services, live work posters, a client roll and a phone that plays a sample menu. Reads like a design studio site or a printed menu board.">
+<meta name="claude:search" content="Portfolio page for Bazaar Branding, a Surat agency that makes animated QR menus for cafés and restaurants. Bold orange and black poster-style layout with client logos and a digital marketing gallery, with huge condensed type, a menu-board list of services, live work posters, a client roll and a phone that plays a sample menu. Reads like a design studio site or a printed menu board.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Caveat:wght@600&family=DM+Mono:wght@400;500&display=swap">
 <style>
@@ -161,12 +161,44 @@ h1.d{font-size:clamp(3rem,8.4vw,6.4rem)}
 /* Contact */
 .contact{background:var(--ink);color:var(--paper);padding-block:clamp(64px,10vw,110px)}
 .contact h2.d{font-size:clamp(2.6rem,7vw,5.6rem);max-width:13ch}
-.contact .num{display:block;margin-top:34px;font-stretch:62%;font-weight:900;color:var(--orange);font-size:clamp(3.4rem,15vw,12rem);line-height:.88;letter-spacing:-.005em;text-decoration:none;white-space:nowrap}
+.contact .num{display:block;margin-top:34px;font-stretch:62%;font-weight:900;color:var(--orange);font-size:clamp(3.4rem,15vw,12rem);line-height:.88;letter-spacing:-.005em;text-decoration:none}
 .contact .num:hover{text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:10px}
 .contact .ig{margin-top:22px;font-family:var(--mono);font-size:14px;letter-spacing:.06em}
 .logo-full{display:block;margin-top:40px;width:min(240px,60%);height:auto;border:1px solid rgba(247,245,240,.25)}
 footer{background:var(--ink);color:var(--paper);border-top:1px solid rgba(247,245,240,.2);padding-block:22px;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px));font-family:var(--mono);font-size:12px;letter-spacing:.05em}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+
+/* Clients + marketing */
+.grp{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin:44px 0 14px}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.logos>*{min-width:0}
+.logos.c3{grid-template-columns:repeat(3,1fr)}
+.liked{font-size:clamp(1.8rem,5vw,3.6rem);max-width:18ch;line-height:.95}
+@media (max-width:700px){.logos.c3{grid-template-columns:repeat(2,1fr)}.tile{height:170px}}
+.logos figure{margin:0}
+.tile{height:200px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden}
+.tile img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.tile.txt{background:var(--paper-2)}
+.tile.txt span{font-size:clamp(1.9rem,4vw,2.7rem);text-align:center}
+.tile.soon{background:transparent;border-style:dashed}
+.logos figcaption{margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--mute)}
+.mkt{background:var(--orange)}
+.mkt .lbl{color:var(--ink)}
+.mkt-sub{max-width:46ch;margin-top:22px;font-size:1.15rem;font-weight:500}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.shots>*{min-width:0}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:var(--paper)}
+.shots figure:nth-child(1){transform:rotate(-1.6deg)}
+.shots figure:nth-child(2){transform:rotate(1.2deg) translateY(14px)}
+.shots figure:nth-child(3){transform:rotate(-.8deg)}
+.shots figcaption{margin-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.04em}
+.mkt-note{margin-top:34px;font-family:var(--mono);font-size:12px;letter-spacing:.04em}
+.svc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);column-gap:40px;border-top:2px solid var(--ink)}
+.svc li{padding:14px 0;border-bottom:2px solid var(--ink);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1}
+@media (max-width:760px){.shots{grid-template-columns:1fr;gap:34px;max-width:380px}.svc{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.shots figure{transform:none!important}}
 
 @media (max-width:900px){
   .hero-grid,.how-grid{grid-template-columns:1fr}
@@ -289,21 +321,60 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       </article>
       <article class="poster b">
         <div class="meta lbl"><span>QR menu</span><span>Surat</span></div>
+        <span class="sticker" style="background:var(--orange);color:var(--ink)">Live</span>
         <div>
           <h3 class="d">Top<br>boy</h3>
-          <p style="margin-top:18px">Another menu built for the table, designed around the dishes that sell.</p>
+          <p style="margin-top:18px">Topboy Pizza, a rooftop pizzeria on the 6th floor in Athwa, Surat. A menu built around its signature pies.</p>
+          <a class="go" href="https://topboy-menu.vercel.app/" target="_blank" rel="noopener">Open the live menu ↗</a>
         </div>
       </article>
     </div>
-    <div class="next"><b>Next on the table: Ushta Tea</b><span class="lbl">Joining soon</span></div>
+    <div class="next"><b>Next on the table: Ushta Tea + Refuel Bar</b><span class="lbl">Joining soon</span></div>
   </div>
 </section>
 
 <section class="sec" id="clients">
   <div class="wrap">
-    <div class="lbl">Already on the tables</div>
-    <h2 class="d">Surat's known names.</h2>
-    <p class="roll"><span>Table Talk Restaurant</span><i>/</i><span>Chente Cafe</span><i>/</i><span>Refuel Bar</span><i>/</i><span>Byting Korner</span><i>/</i><span>Seven Night Ice Cream</span><i>/</i><span>Natural Ice Creams</span><i>/</i><span>Cafe Beats</span><i>/</i><span class="soon">Ushta Tea<sup>SOON</sup></span></p>
+    <div class="lbl">Who we work with</div>
+    <h2 class="d">Surat's tables run on us.</h2>
+
+    <h3 class="grp">Our current clients</h3>
+    <div class="logos c3">
+      <figure><div class="tile" style="background:#C01319"><img src="tabletalk.jpg" alt="Let's Table Talk logo" width="210" height="210"></div><figcaption>Table Talk</figcaption></figure>
+      <figure><div class="tile" style="background:#fff"><img src="chente.jpg" alt="Chente logo" width="235" height="85"></div><figcaption>Chente</figcaption></figure>
+      <figure><div class="tile" style="background:#060709"><img src="cafebeats.jpg" alt="Café Beats logo" width="260" height="130"></div><figcaption>Cafe Beats · content creation</figcaption></figure>
+      <figure><div class="tile txt"><span class="d">Natural<br>Ice Creams</span></div><figcaption>Natural Ice Creams · content creation</figcaption></figure>
+      <figure><div class="tile" style="background:#000"><img src="bk.jpg" alt="Byting Korner logo" width="246" height="204"></div><figcaption>Byting Korner</figcaption></figure>
+      <figure><div class="tile" style="background:#2B1146"><img src="sevenkings.png" alt="Seven Kings Dessert Dynasty logo" width="76" height="120"></div><figcaption>Seven Kings</figcaption></figure>
+    </div>
+
+    <h3 class="grp">Liked by cafés &amp; restaurants</h3>
+    <p class="liked d">Many more cafés and restaurants across Surat.</p>
+
+    <h3 class="grp">Joining soon</h3>
+    <div class="logos">
+      <figure><div class="tile txt soon"><span class="d">Ushta<br>Tea</span></div><figcaption>Ushta Tea · soon</figcaption></figure>
+      <figure><div class="tile txt soon"><span class="d">Refuel<br>Bar</span></div><figcaption>Refuel Bar · soon</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec mkt" id="marketing">
+  <div class="wrap">
+    <div class="lbl">Digital marketing</div>
+    <h2 class="d">We also run the content.</h2>
+    <p class="mkt-sub">Posters, reels and ad creatives for your feed, built around your best dishes. One look, every post.</p>
+    <div class="shots">
+      <figure><img src="poster1.jpg" alt="Signature dish poster: green rice and creamy sauce bowl" width="360" height="360"><figcaption>Fresh, Light &amp; Full of Flavours</figcaption></figure>
+      <figure><img src="poster2.jpg" alt="Signature dish poster: glossy spicy starter" width="360" height="360"><figcaption>Spicy, Tangy &amp; Totally Irresistible</figcaption></figure>
+      <figure><img src="poster3.jpg" alt="Cafe Beats cheesy nachos bestseller poster" width="360" height="360"><figcaption>Cheesy Nachos, Cafe Beats</figcaption></figure>
+    </div>
+    <p class="mkt-note">Sample posters prepared for Cafe Beats (@dehuti_baldaniya), Surat.</p>
+    <ul class="svc">
+      <li>Content creation</li><li>Dish posters</li><li>Hook cards</li><li>Reel creatives</li>
+      <li>Meta ad creatives</li><li>Desk offer posters</li><li>Dish standees</li><li>QR resin menus</li>
+      <li>Review frames</li><li>Discount &amp; gift cards</li>
+    </ul>
   </div>
 </section>
 
